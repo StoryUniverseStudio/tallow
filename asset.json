@@ -1,24 +1,22 @@
 {
-  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.2.0/asset.schema.json",
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.7.1/asset.schema.json",
   "schema": 1,
   "name": "tallow",
   "title": "Tallow",
   "description": "Tallow candle fat for Blender and Cycles: dull, yellowish and slightly see-through. There's beeswax and a cotton wick too.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "material",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/tallow",
-  "tags": [
-    "1800s",
-    "beeswax",
-    "candle",
-    "fat",
-    "tallow",
-    "wax",
-    "wick"
-  ],
+  "tags": ["1800s", "beeswax", "candle", "fat", "tallow", "wax", "wick"],
   "thumbnail": "images/thumbnail.jpg",
-  "blender": {
-    "tested": "5.3"
+  "blender": {"tested": "5.3"},
+  "interface": {
+    "offers": [
+      {"name": "Beeswax", "kind": "material", "file": "Tallow.blend", "attributes": ["grime", "soot"]},
+      {"name": "New tallow", "kind": "material", "file": "Tallow.blend", "attributes": ["grime", "soot"]},
+      {"name": "Tallow", "kind": "material", "file": "Tallow.blend", "attributes": ["grime", "soot"]},
+      {"name": "Wick", "kind": "material", "file": "Tallow.blend", "attributes": ["soot"]}
+    ]
   }
 }
